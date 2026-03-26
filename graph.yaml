@@ -1,9 +1,0 @@
-name: baragaun-com
-description: Hadron graph for the baragaun-com domain — Baragaun, Inc. shared topics
-version: "0.1.0"
-
-owner: holger@baragaun.com
-license: proprietary
-
-provides:
-  - baragaun-com
