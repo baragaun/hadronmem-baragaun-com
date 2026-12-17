@@ -1,11 +1,11 @@
 ---
-urn: baragaun.com:about
 name: Baragaun
+id: 019d29138e4170e1bcaa229783ea5d39
 description: Baragaun, Inc. — maker of Hadron, a knowledge management platform for AI agents.
-url: https://baragaun.com
 tags:
   - organization
-id: 019d29138e4170e1bcaa229783ea5d39
+urn: baragaun.com:about
+aliases: [""]
 ---
 
 ## Baragaun, Inc.
